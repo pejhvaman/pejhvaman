@@ -1,0 +1,41 @@
+name: Refresh public contribution dashboard
+
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '17 6 * * 1'
+  push:
+    branches: [main]
+    paths:
+      - 'scripts/update-activity.mjs'
+      - '.github/workflows/update-activity.yml'
+
+permissions:
+  contents: write
+
+concurrency:
+  group: profile-activity-refresh
+  cancel-in-progress: false
+
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Check out profile repository
+        uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683 # v4.2.2
+        with:
+          ref: main
+      - name: Generate the dashboard from GitHub
+        run: node scripts/update-activity.mjs
+      - name: Publish only the generated SVG
+        run: |
+          git add -- assets/github-activity.svg
+          if git diff --cached --quiet; then
+            echo "Dashboard is already current."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "chore: refresh contribution dashboard"
+          git push origin HEAD:main
