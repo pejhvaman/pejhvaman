@@ -1,91 +1,98 @@
+<div align="center">
 
-# Hi, I'm Pezhwa Yazdan 👋
+<img src="./assets/profile-hero.svg" width="100%" alt="Pezhwa Yazdan — Frontend Developer. Design-minded, engineering-driven." />
 
-### Frontend Developer | React · Next.js · TypeScript
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/pezhdev/)
+[![GitLab](https://img.shields.io/badge/GitLab-Profile-172B3B?style=for-the-badge&logo=gitlab&logoColor=FC6D26)](https://gitlab.com/pejhvaman)
+[![GitHub](https://img.shields.io/badge/GitHub-Repositories-172B3B?style=for-the-badge&logo=github&logoColor=white)](https://github.com/pejhvaman?tab=repositories)
 
-I build modern, maintainable, and user-centered web applications. I'm particularly interested in frontend architecture, scalable software, developer experience, and the intersection of engineering and design.
+**Building reliable, thoughtful web experiences with React, Next.js and TypeScript.**
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/pezhdev/)
-[![GitLab](https://img.shields.io/badge/GitLab-Profile-FC6D26?style=flat-square&logo=gitlab&logoColor=white)](https://gitlab.com/pejhvaman)
+Open to remote frontend engineering opportunities and meaningful collaborations.
+
+</div>
+
+## About
+
+I'm a frontend developer who enjoys turning complex product requirements into intuitive interfaces and maintainable software. My work spans production web applications, e-commerce, dashboards, authentication, and API-driven experiences.
+
+| What I care about | What I bring |
+| :--- | :--- |
+| **Product experience** | Responsive interfaces, accessibility, and attention to UI/UX |
+| **Frontend engineering** | Type-safe architecture, server state, robust authentication, and reusable components |
+| **Quality & collaboration** | Maintainable code, performance, clear documentation, and working closely with teams |
+
+## Selected work
+
+<table>
+  <tr>
+    <td>
+      <h3><a href="https://opari.app">Opari</a></h3>
+      <p><strong>Social fundraising &amp; campaign platform</strong></p>
+      <p>Contributed to production frontend features spanning authentication, campaigns, user profiles, payments, and social interactions.</p>
+      <p><code>Next.js</code> · <code>React</code> · <code>TypeScript</code></p>
+    </td>
+    <td>
+      <h3><a href="https://whiterosekid.com">White Rose Kid</a></h3>
+      <p><strong>E-commerce platform &amp; admin dashboard</strong></p>
+      <p>Developed the customer-facing frontend and administration interface with the Clofy engineering team.</p>
+      <p><code>Frontend</code> · <code>E-commerce</code> · <code>Dashboard</code></p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2">
+      <h3><a href="https://github.com/pejhvaman/linkedin-mcp">LinkedIn MCP Server</a></h3>
+      <p><strong>Local AI developer tooling · Public project</strong></p>
+      <p>A TypeScript-based Model Context Protocol server for authorized, read-only LinkedIn profile integration with Codex and VS Code.</p>
+      <p><code>TypeScript</code> · <code>Node.js</code> · <code>MCP</code> · <code>OAuth 2.0</code></p>
+    </td>
+  </tr>
+</table>
+
+> Much of my production and collaborative work lives in private repositories or on GitLab.
+
+## Technical toolkit
+
+<div align="left">
+
+| Area | Technologies |
+| :--- | :--- |
+| **Frontend** | <img src="https://skillicons.dev/icons?i=react,nextjs,ts,js,html,css,tailwind&theme=dark" height="42" alt="React, Next.js, TypeScript, JavaScript, HTML, CSS, Tailwind CSS" /><br/>Ant Design · Responsive UI · Component architecture |
+| **Mobile** | <img src="https://skillicons.dev/icons?i=react,ts&theme=dark" height="42" alt="React Native and TypeScript" /><br/>React Native · Expo · React Navigation |
+| **Data & application state** | TanStack Query · Zustand · Redux Toolkit · React Hook Form · Axios · REST APIs · Auth.js |
+| **Tooling & design** | <img src="https://skillicons.dev/icons?i=git,github,gitlab,vite,webpack,figma,vscode&theme=dark" height="42" alt="Git, GitHub, GitLab, Vite, Webpack, Figma and VS Code" /><br/>Build tooling · Version control · Design handoff |
+| **Currently exploring** | <img src="https://skillicons.dev/icons?i=nodejs,linux,bash&theme=dark" height="42" alt="Node.js, Linux, Bash" /><br/>Backend engineering · Linux administration · System design · AI and MCP |
+
+</div>
+
+## GitHub activity
+
+<div align="center">
+
+<img src="https://github-readme-stats.vercel.app/api?username=pejhvaman&amp;show_icons=true&amp;hide_rank=true&amp;hide_border=false&amp;bg_color=0d1925&amp;title_color=51e1ca&amp;text_color=c0d0dc&amp;icon_color=51e1ca&amp;border_color=334858" height="166" alt="Public GitHub contribution statistics" />
+<img src="https://streak-stats.demolab.com?user=pejhvaman&amp;background=0d1925&amp;border=334858&amp;ring=51e1ca&amp;fire=51e1ca&amp;currStreakLabel=51e1ca&amp;sideLabels=c0d0dc&amp;currStreakNum=f3f8fa&amp;sideNums=f3f8fa&amp;dates=8da3b4" height="166" alt="GitHub contribution streak statistics" />
+
+<br />
+
+[![GitHub activity graph](https://github-readme-activity-graph.vercel.app/graph?username=pejhvaman&bg_color=0d1925&color=c0d0dc&line=51e1ca&point=8adcf0&area=true&area_color=235a63&hide_border=false&custom_title=Contribution%20activity)](https://github.com/pejhvaman?tab=overview)
+
+</div>
+
+<sub>These visualizations reflect activity visible to their GitHub data sources, not the full scope of my production work or contributions across other platforms.</sub>
+
+## Currently focused on
+
+- Deepening my expertise in modern frontend architecture and building end-to-end products.
+- Expanding into backend engineering, system design, and Linux.
+- Exploring practical AI integrations and agent-assisted software development.
+- Collaborating with the Clofy team on software projects and engineering practices.
 
 ---
 
-## About Me
+<div align="center">
 
-- Frontend developer with experience building and maintaining production web applications.
-- Specialized in React, Next.js, TypeScript, and modern frontend architecture.
-- Experienced in authentication, API integration, state management, dashboards, and complex user interfaces.
-- Passionate about clean code, performance, maintainability, and thoughtful UI/UX.
-- Collaborating on software projects with a small engineering team at Clofy.
-- Expanding my expertise into backend engineering, Linux, system design, and AI-powered developer tooling.
+**Build for people. Engineer for change.**
 
-## Technical Stack
+[Let's connect on LinkedIn](https://www.linkedin.com/in/pezhdev/) · [Explore my work](https://github.com/pejhvaman?tab=repositories)
 
-### Frontend & Mobile
-
-![Frontend](https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,tailwind)
-
-React · Next.js · TypeScript · JavaScript · React Native · Expo · Tailwind CSS · Ant Design
-
-### State Management & Data
-
-- TanStack Query
-- Zustand
-- Redux Toolkit
-- React Hook Form
-- REST APIs & Axios
-- Auth.js
-
-### Development & Design Tools
-
-![Tools](https://skillicons.dev/icons?i=git,github,gitlab,vite,webpack,npm,figma,vscode)
-
-### Currently Exploring
-
-![Learning](https://skillicons.dev/icons?i=nodejs,linux,bash)
-
-- Backend development and API architecture
-- Linux and system administration
-- Software architecture and system design
-- Model Context Protocol (MCP)
-- AI integration and agent-assisted software engineering
-
----
-
-## Selected Work
-
-| Project | Description |
-|---------|-------------|
-| **[Opari](https://opari.app)** | Contributed to the frontend development of a social fundraising and campaign platform, including authentication, campaign management, user profiles, payments, and social features. |
-| **[White Rose Kid](https://whiterosekid.com)** | Developed the frontend of an e-commerce platform and its administration dashboard as part of the Clofy team. |
-| **[LinkedIn MCP Server](https://github.com/pejhvaman/linkedin-mcp)** | A TypeScript-based MCP server enabling secure, local, read-only LinkedIn integration with AI-powered development tools. |
-
-> Many of my professional and collaborative projects are hosted in private repositories or on GitLab.
-
----
-
-## Engineering Philosophy
-
-I believe good software is not just about making things work. It is about building solutions that are understandable, reliable, maintainable, and valuable to the people who use them.
-
-My priorities are:
-
-- Simplicity over unnecessary complexity
-- Maintainability over short-term shortcuts
-- User experience supported by sound engineering
-- Continuous learning through real-world challenges
-- Collaboration, ownership, and constructive feedback
-
-## Current Focus
-
-I'm currently focused on becoming a more well-rounded software engineer, deepening my frontend expertise while building end-to-end products and exploring practical applications of AI in software development.
-
-I'm also open to remote frontend engineering opportunities and collaborations with teams that value engineering quality and continuous improvement.
-
----
-
-## Let's Connect
-
-- [LinkedIn](https://www.linkedin.com/in/pezhdev/)
-- [GitLab](https://gitlab.com/pejhvaman)
-- [GitHub Repositories](https://github.com/pejhvaman?tab=repositories)
+</div>
