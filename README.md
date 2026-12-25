@@ -63,18 +63,6 @@ I'm committed to continuous learning and going deeper into the fundamentals, arc
 | **Tooling & design** | <img src="./assets/toolkit-tooling.svg" height="38" alt="Development and design icons" /> <img src="./assets/toolkit-collaboration.svg" height="38" alt="Jira, Bitbucket and Confluence icons" /><br/>Git · GitHub · GitLab · Vite · Figma · VS Code<br/>**Jira · Bitbucket · Confluence** |
 | **Currently exploring** | **Frontend engineering in depth** · Backend engineering · Linux administration · System design · Agentic software engineering |
 
-## GitHub contribution activity
-
-<div align="center">
-
-<a href="https://github.com/pejhvaman?tab=overview">
-  <img src="./assets/github-activity.svg" width="100%" alt="GitHub contribution dashboard showing visible contributions, active days, longest streak and contribution calendar." />
-</a>
-
-<sub>Based on my publicly visible GitHub profile calendar. Private repositories and contributions on other platforms may not appear here.</sub>
-
-</div>
-
 ## Current learning direction
 
 - **Primary focus:** Deepening frontend engineering, including browser fundamentals, frontend architecture, performance, accessibility, and testing.
