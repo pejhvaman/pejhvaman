@@ -68,6 +68,6 @@ I'm committed to continuous learning and going deeper into the fundamentals, arc
 
 **Build for people. Engineer for change.**
 
-[Let's connect on LinkedIn](https://www.linkedin.com/in/pezhdev/) · [Explore my work](https://github.com/pejhvaman?tab=repositories)
+[Let's connect on LinkedIn](https://www.linkedin.com/in/pezhdev/)
 
 </div>
