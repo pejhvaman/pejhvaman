@@ -41,14 +41,6 @@ I'm committed to continuous learning and going deeper into the fundamentals, arc
       <p><code>Frontend</code> · <code>E-commerce</code> · <code>Dashboard</code></p>
     </td>
   </tr>
-  <tr>
-    <td colspan="2">
-      <h3><a href="https://github.com/pejhvaman/linkedin-mcp">LinkedIn MCP Server</a></h3>
-      <p><strong>Local developer tooling · Public project</strong></p>
-      <p>A TypeScript-based Model Context Protocol server for authorized, read-only LinkedIn profile integration with Codex and VS Code.</p>
-      <p><code>TypeScript</code> · <code>Node.js</code> · <code>MCP</code> · <code>OAuth 2.0</code></p>
-    </td>
-  </tr>
 </table>
 
 > Much of my production and collaborative work lives in private repositories or on GitLab.
