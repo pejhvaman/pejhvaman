@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="552" height="254" viewBox="0 0 552 254" role="img" aria-labelledby="name description">
+<title id="name">White Rose Kid</title><desc id="description">E-commerce platform and admin dashboard. Developed the customer-facing frontend and administration interface with the Clofy engineering team.</desc>
+<defs>
+  <linearGradient id="bg" x1="0" x2="1" y1="0" y2="1"><stop stop-color="#08172c"/><stop offset="1" stop-color="#0b2541"/></linearGradient>
+  <radialGradient id="flare"><stop stop-color="#2a78b8" stop-opacity=".21"/><stop offset="1" stop-color="#2a78b8" stop-opacity="0"/></radialGradient>
+  <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse"><path d="M24 0H0V24" fill="none" stroke="#3d7eb2" stroke-opacity=".15" stroke-width="1"/><path d="M12 0V24M0 12H24" fill="none" stroke="#32638a" stroke-opacity=".065" stroke-width="1"/></pattern>
+  <clipPath id="bounds"><rect x="1" y="1" width="550" height="252" rx="10"/></clipPath>
+</defs>
+<g clip-path="url(#bounds)">
+<rect width="552" height="254" fill="url(#bg)"/>
+<rect width="552" height="254" fill="url(#grid)"/>
+<ellipse cx="452.64" cy="127" rx="253.92000000000002" ry="228.6" fill="url(#flare)"/>
+<path d="M18 106H534 M18 216H534" stroke="#2b648e" stroke-opacity=".82"/>
+<text x="24" y="49" fill="#f2f8ff" font-family="Arial, Helvetica, sans-serif" font-size="31" font-weight="700" text-anchor="start" letter-spacing="-0.5">White Rose Kid</text>
+<text x="25" y="77" fill="#7cd7ef" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="700" text-anchor="start" letter-spacing="0">E-commerce platform &amp;</text>
+<text x="25" y="98" fill="#7cd7ef" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="700" text-anchor="start" letter-spacing="0">admin dashboard</text>
+<g transform="translate(455 55)">
+<circle r="30" fill="#0c2945" stroke="#3e8fb7"/><circle r="23" fill="none" stroke="#416c92" stroke-dasharray="2 4"/>
+<rect x="-18" y="-13" width="36" height="26" rx="3" fill="#0f3454" stroke="#59cbea"/>
+<path d="M-18-7H18M-6-7V13" stroke="#4b8db9"/>
+<rect x="0" y="-2" width="13" height="5" rx="1.5" fill="#58d2ef"/><path d="M0 7H12M-14-1H-10M-14 3H-10M-14 7H-10" stroke="#7daacd" stroke-width="1.3" stroke-linecap="round"/>
+</g>
+<text x="25" y="139" fill="#d4e4f2" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="400" text-anchor="start" letter-spacing="0">Developed the customer-facing frontend</text>
+<text x="25" y="166" fill="#d4e4f2" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="400" text-anchor="start" letter-spacing="0">and administration interface with the</text>
+<text x="25" y="193" fill="#d4e4f2" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="400" text-anchor="start" letter-spacing="0">Clofy engineering team.</text>
+<text x="25" y="240" fill="#94c9e8" font-family="Consolas, SFMono-Regular, monospace" font-size="14" font-weight="400" text-anchor="start" letter-spacing="0.45">FRONTEND  /  E-COMMERCE  /  DASHBOARD</text>
+<path d="M514 228H534V248" fill="none" stroke="#5ac6eb" stroke-width="1.1"/>
+</g>
+<rect x="1" y="1" width="550" height="252" rx="10" fill="none" stroke="#326c98" stroke-width="1.25"/>
+<path d="M14 5H5V14 M538 5H547V14 M5 240V249H14 M547 240V249H538" fill="none" stroke="#56c9ed" stroke-opacity=".75" stroke-width="1.3"/>
+</svg>

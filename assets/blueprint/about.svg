@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="378" viewBox="0 0 1120 378" role="img" aria-labelledby="name description">
+<title id="name">About &amp; engineering focus</title><desc id="description">About Pezhwa: production web applications, e-commerce, dashboards, authentication, API-driven experiences, and ongoing frontend engineering learning. Focus: product experience, frontend engineering, quality and collaboration.</desc>
+<defs>
+  <linearGradient id="bg" x1="0" x2="1" y1="0" y2="1"><stop stop-color="#08172c"/><stop offset="1" stop-color="#0b2541"/></linearGradient>
+  <radialGradient id="flare"><stop stop-color="#2a78b8" stop-opacity=".21"/><stop offset="1" stop-color="#2a78b8" stop-opacity="0"/></radialGradient>
+  <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse"><path d="M24 0H0V24" fill="none" stroke="#3d7eb2" stroke-opacity=".15" stroke-width="1"/><path d="M12 0V24M0 12H24" fill="none" stroke="#32638a" stroke-opacity=".065" stroke-width="1"/></pattern>
+  <clipPath id="bounds"><rect x="1" y="1" width="1118" height="376" rx="10"/></clipPath>
+</defs>
+<g clip-path="url(#bounds)">
+<rect width="1120" height="378" fill="url(#bg)"/>
+<rect width="1120" height="378" fill="url(#grid)"/>
+<ellipse cx="918.4" cy="189" rx="515.2" ry="340.2" fill="url(#flare)"/>
+<text x="33" y="45" fill="#d4e4f2" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="400" text-anchor="start" letter-spacing="0">I&apos;m a frontend developer who enjoys turning complex product requirements into intuitive interfaces</text>
+<text x="33" y="73" fill="#d4e4f2" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="400" text-anchor="start" letter-spacing="0">and maintainable software. My work spans production web applications, e-commerce, dashboards,</text>
+<text x="33" y="101" fill="#d4e4f2" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="400" text-anchor="start" letter-spacing="0">authentication, and API-driven experiences.</text>
+<text x="33" y="145" fill="#a6cde9" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="400" text-anchor="start" letter-spacing="0">I&apos;m committed to continuous learning and going deeper into the fundamentals, architecture,</text>
+<text x="33" y="173" fill="#a6cde9" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="400" text-anchor="start" letter-spacing="0">and craft of frontend engineering.</text>
+<path d="M33 193H1087" stroke="#32678f" stroke-width="1"/>
+<text x="33" y="214" fill="#55d9f6" font-family="Consolas, SFMono-Regular, monospace" font-size="14" font-weight="bold" text-anchor="start" letter-spacing="1.5">ENGINEERING FOCUS</text>
+<rect x="32" y="228" width="342" height="132" rx="7" fill="#0b213a" fill-opacity=".92" stroke="#3b7daf" stroke-opacity=".9"/><path d="M36 247V232H51" fill="none" stroke="#62ccf0" stroke-opacity=".8" stroke-width="1.3"/><rect x="389" y="228" width="342" height="132" rx="7" fill="#0b213a" fill-opacity=".92" stroke="#3b7daf" stroke-opacity=".9"/><path d="M393 247V232H408" fill="none" stroke="#62ccf0" stroke-opacity=".8" stroke-width="1.3"/><rect x="746" y="228" width="342" height="132" rx="7" fill="#0b213a" fill-opacity=".92" stroke="#3b7daf" stroke-opacity=".9"/><path d="M750 247V232H765" fill="none" stroke="#62ccf0" stroke-opacity=".8" stroke-width="1.3"/>
+<text x="49" y="258" fill="#f2f8ff" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="700" text-anchor="start" letter-spacing="0">Product experience</text>
+<text x="49" y="291" fill="#d4e4f2" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="400" text-anchor="start" letter-spacing="0">Responsive interfaces, accessibility,</text>
+<text x="49" y="316" fill="#d4e4f2" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="400" text-anchor="start" letter-spacing="0">and attention to UI/UX</text>
+<text x="406" y="258" fill="#f2f8ff" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="700" text-anchor="start" letter-spacing="0">Frontend engineering</text>
+<text x="406" y="290" fill="#d4e4f2" font-family="Arial, Helvetica, sans-serif" font-size="17.5" font-weight="400" text-anchor="start" letter-spacing="0">Type-safe architecture, server state,</text>
+<text x="406" y="313" fill="#d4e4f2" font-family="Arial, Helvetica, sans-serif" font-size="17.5" font-weight="400" text-anchor="start" letter-spacing="0">robust authentication, and</text>
+<text x="406" y="336" fill="#d4e4f2" font-family="Arial, Helvetica, sans-serif" font-size="17.5" font-weight="400" text-anchor="start" letter-spacing="0">reusable components</text>
+<text x="763" y="258" fill="#f2f8ff" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="700" text-anchor="start" letter-spacing="0">Quality &amp; collaboration</text>
+<text x="763" y="290" fill="#d4e4f2" font-family="Arial, Helvetica, sans-serif" font-size="17.5" font-weight="400" text-anchor="start" letter-spacing="0">Maintainable code, performance,</text>
+<text x="763" y="313" fill="#d4e4f2" font-family="Arial, Helvetica, sans-serif" font-size="17.5" font-weight="400" text-anchor="start" letter-spacing="0">clear documentation, and working</text>
+<text x="763" y="336" fill="#d4e4f2" font-family="Arial, Helvetica, sans-serif" font-size="17.5" font-weight="400" text-anchor="start" letter-spacing="0">closely with teams</text>
+</g>
+<rect x="1" y="1" width="1118" height="376" rx="10" fill="none" stroke="#326c98" stroke-width="1.25"/>
+<path d="M14 5H5V14 M1106 5H1115V14 M5 364V373H14 M1115 364V373H1106" fill="none" stroke="#56c9ed" stroke-opacity=".75" stroke-width="1.3"/>
+</svg>

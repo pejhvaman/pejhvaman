@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="319" viewBox="0 0 1120 319" role="img" aria-labelledby="name description">
+<title id="name">Pezhwa Yazdan — Frontend Developer</title><desc id="description">Design-minded. Engineering-driven. Building thoughtful, reliable frontend systems with React, Next.js and TypeScript. Frontend engineering, web applications, dashboards and UI/UX.</desc>
+<defs>
+  <linearGradient id="bg" x1="0" x2="1" y1="0" y2="1"><stop stop-color="#08172c"/><stop offset="1" stop-color="#0b2541"/></linearGradient>
+  <radialGradient id="flare"><stop stop-color="#2a78b8" stop-opacity=".21"/><stop offset="1" stop-color="#2a78b8" stop-opacity="0"/></radialGradient>
+  <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse"><path d="M24 0H0V24" fill="none" stroke="#3d7eb2" stroke-opacity=".15" stroke-width="1"/><path d="M12 0V24M0 12H24" fill="none" stroke="#32638a" stroke-opacity=".065" stroke-width="1"/></pattern>
+  <clipPath id="bounds"><rect x="1" y="1" width="1118" height="317" rx="11"/></clipPath>
+</defs>
+<g clip-path="url(#bounds)">
+<rect width="1120" height="319" fill="url(#bg)"/>
+<rect width="1120" height="319" fill="url(#grid)"/>
+<ellipse cx="918.4" cy="159.5" rx="515.2" ry="287.1" fill="url(#flare)"/>
+<path d="M22 40H1098M22 261H1098" stroke="#36648a" stroke-width="1"/>
+<text x="31" y="26" fill="#81d8f1" font-family="Consolas, SFMono-Regular, monospace" font-size="13" font-weight="bold" text-anchor="start" letter-spacing="2">@PEJHVAMAN</text>
+<text x="1088" y="26" fill="#9bb9d5" font-family="Consolas, SFMono-Regular, monospace" font-size="13" font-weight="400" text-anchor="end" letter-spacing="1.8">DESIGN · ENGINEERING</text>
+<text x="42" y="78" fill="#55d9f6" font-family="Consolas, SFMono-Regular, monospace" font-size="17" font-weight="bold" text-anchor="start" letter-spacing="2.7">FRONTEND DEVELOPER</text>
+<text x="39" y="135" fill="#f2f8ff" font-family="Arial, Helvetica, sans-serif" font-size="64" font-weight="700" text-anchor="start" letter-spacing="-2">Pezhwa Yazdan</text>
+<text x="43" y="170" fill="#bcd5e8" font-family="Arial, Helvetica, sans-serif" font-size="23" font-weight="400" text-anchor="start" letter-spacing="0">Design-minded. Engineering-driven.</text>
+<text x="43" y="209" fill="#e5f1fc" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="400" text-anchor="start" letter-spacing="0">Building thoughtful, reliable frontend systems</text>
+<text x="43" y="236" fill="#e5f1fc" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="400" text-anchor="start" letter-spacing="0">with React, Next.js and TypeScript.</text>
+<!-- An original CAD-style exploded interface, without text labels. -->
+<g transform="translate(890 149)">
+  <circle r="105" fill="none" stroke="#225985" stroke-opacity=".68" stroke-dasharray="2 7"/>
+  <circle r="91" fill="none" stroke="#3d85b7" stroke-opacity=".72"/>
+  <circle r="78" fill="none" stroke="#2d6187" stroke-opacity=".62" stroke-dasharray="1 5"/>
+  <path d="M-112 0H112M0-112V112" fill="none" stroke="#2b5b84" stroke-opacity=".6" stroke-dasharray="3 5"/>
+  <g stroke="#3675a2" stroke-width="1.25" fill="#0e2b46" fill-opacity=".85" stroke-linejoin="round">
+    <path d="M-72-10L-12-47L72-5L12 32Z"/>
+    <path d="M-72 7L-12-30L72 12L12 49Z"/>
+    <path d="M-72 24L-12-13L72 29L12 66Z"/>
+    <path d="M-72-10V24M72-5V29M12 32V66M-12-47V-13" stroke-dasharray="3 4" fill="none"/>
+  </g>
+  <g transform="translate(0 -10)" stroke-linejoin="round">
+    <path d="M-72-10L-12-47L72-5L12 32Z" fill="#123653" stroke="#64cfef" stroke-width="1.6"/>
+    <path d="M-62-10L-12-40L62-4L12 25Z" fill="#0c253e" stroke="#2e7ba8" stroke-width=".8"/>
+    <path d="M-47-19L-5 2L8-6L-34-27Z" fill="#2b80a9"/>
+    <path d="M-22-35L20-14L32-21L-10-42Z" fill="#29799e"/>
+    <path d="M24-11L49 2L32 12L7-1Z" fill="#1d5b80" stroke="#4ac9ea" stroke-width=".8"/>
+    <path d="M-20 1L11 17L-3 25L-34 9Z" fill="#174c70" stroke="#3da8d0" stroke-width=".8"/>
+    <circle cx="-72" cy="-10" r="2.8" fill="#52d4f4"/>
+    <circle cx="72" cy="-5" r="2.8" fill="#52d4f4"/>
+    <circle cx="12" cy="32" r="2.8" fill="#52d4f4"/>
+  </g>
+  <g>
+    <path d="M12-90A91 91 0 0 1 77-48" stroke="#55d9f6" stroke-width="2.2" stroke-linecap="round" fill="none"/>
+    <circle cx="77" cy="-48" r="3.1" fill="#8ce5f7"/>
+    <animateTransform attributeName="transform" type="rotate" from="0 0 0" to="360 0 0" dur="18s" repeatCount="indefinite"/>
+  </g>
+  <g stroke="#4b9fc5" stroke-width="1" stroke-dasharray="3 4" opacity=".8"><path d="M-80-64L-123-91H-151M88 58L119 83H145" fill="none"/><circle cx="-151" cy="-91" r="2" fill="#59d3ef"/><circle cx="145" cy="83" r="2" fill="#59d3ef"/></g>
+</g>
+<path d="M344 261V318M626 261V318M905 261V318" stroke="#38769f" stroke-opacity=".7" fill="none"/>
+<text x="42" y="283" fill="#8eb2cf" font-family="Consolas, SFMono-Regular, monospace" font-size="12" font-weight="400" text-anchor="start" letter-spacing="1">PRIMARY FOCUS</text><text x="42" y="305" fill="#e7f2ff" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="700" text-anchor="start" letter-spacing="0">Frontend engineering</text>
+<text x="370" y="283" fill="#8eb2cf" font-family="Consolas, SFMono-Regular, monospace" font-size="12" font-weight="400" text-anchor="start" letter-spacing="1">CORE STACK</text><text x="370" y="305" fill="#d9eeff" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="700" text-anchor="start" letter-spacing="0">React · Next.js · TypeScript</text>
+<text x="650" y="283" fill="#8eb2cf" font-family="Consolas, SFMono-Regular, monospace" font-size="12" font-weight="400" text-anchor="start" letter-spacing="1">PRODUCT WORK</text><text x="650" y="305" fill="#d9eeff" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="700" text-anchor="start" letter-spacing="0">Web apps · Dashboards</text>
+<text x="930" y="283" fill="#8eb2cf" font-family="Consolas, SFMono-Regular, monospace" font-size="12" font-weight="400" text-anchor="start" letter-spacing="1">DESIGN</text><text x="930" y="305" fill="#d9eeff" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="700" text-anchor="start" letter-spacing="0">UI / UX</text>
+</g>
+<rect x="1" y="1" width="1118" height="317" rx="11" fill="none" stroke="#326c98" stroke-width="1.25"/>
+<path d="M14 5H5V14 M1106 5H1115V14 M5 305V314H14 M1115 305V314H1106" fill="none" stroke="#56c9ed" stroke-opacity=".75" stroke-width="1.3"/>
+</svg>

@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="75" viewBox="0 0 1120 75" role="img" aria-labelledby="name description">
+<title id="name">Build for people. Engineer for change.</title><desc id="description">Build for people. Engineer for change. Connect on LinkedIn.</desc>
+<defs>
+  <linearGradient id="bg" x1="0" x2="1" y1="0" y2="1"><stop stop-color="#08172c"/><stop offset="1" stop-color="#0b2541"/></linearGradient>
+  <radialGradient id="flare"><stop stop-color="#2a78b8" stop-opacity=".21"/><stop offset="1" stop-color="#2a78b8" stop-opacity="0"/></radialGradient>
+  <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse"><path d="M24 0H0V24" fill="none" stroke="#3d7eb2" stroke-opacity=".15" stroke-width="1"/><path d="M12 0V24M0 12H24" fill="none" stroke="#32638a" stroke-opacity=".065" stroke-width="1"/></pattern>
+  <clipPath id="bounds"><rect x="1" y="1" width="1118" height="73" rx="10"/></clipPath>
+</defs>
+<g clip-path="url(#bounds)">
+<rect width="1120" height="75" fill="url(#bg)"/>
+<rect width="1120" height="75" fill="url(#grid)"/>
+<ellipse cx="918.4" cy="37.5" rx="515.2" ry="67.5" fill="url(#flare)"/>
+<path d="M31 38H183M937 38H1089" stroke="#3675a2" stroke-opacity=".7" stroke-dasharray="3 5"/>
+<circle cx="185" cy="38" r="3" fill="#58d4ef"/><circle cx="935" cy="38" r="3" fill="#58d4ef"/>
+<text x="560" y="46" fill="#d9edfb" font-family="Arial, Helvetica, sans-serif" font-size="25" font-weight="700" text-anchor="middle" letter-spacing="0">Build for people. Engineer for change.</text>
+</g>
+<rect x="1" y="1" width="1118" height="73" rx="10" fill="none" stroke="#326c98" stroke-width="1.25"/>
+<path d="M14 5H5V14 M1106 5H1115V14 M5 61V70H14 M1115 61V70H1106" fill="none" stroke="#56c9ed" stroke-opacity=".75" stroke-width="1.3"/>
+</svg>

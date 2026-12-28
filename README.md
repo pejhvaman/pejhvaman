@@ -1,16 +1,56 @@
 <div align="center">
 
-<img src="./assets/profile-hero.svg" width="100%" alt="Pezhwa Yazdan — Frontend Developer. Design-minded, engineering-driven." />
+<img src="./assets/blueprint/hero.svg" width="100%" alt="Pezhwa Yazdan — Frontend Developer. Design-minded. Engineering-driven. Building thoughtful, reliable frontend systems with React, Next.js and TypeScript." />
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/pezhdev/)
-[![GitLab](https://img.shields.io/badge/GitLab-Profile-172B3B?style=for-the-badge&logo=gitlab&logoColor=FC6D26)](https://gitlab.com/pejhvaman)
-[![GitHub](https://img.shields.io/badge/GitHub-Repositories-172B3B?style=for-the-badge&logo=github&logoColor=white)](https://github.com/pejhvaman?tab=repositories)
+<a href="https://www.linkedin.com/in/pezhdev/"><img src="./assets/blueprint/linkedin.svg" height="42" alt="LinkedIn" /></a>
+<a href="https://gitlab.com/pejhvaman"><img src="./assets/blueprint/gitlab.svg" height="42" alt="GitLab" /></a>
+<a href="https://github.com/pejhvaman?tab=repositories"><img src="./assets/blueprint/github.svg" height="42" alt="GitHub repositories" /></a>
+
+**Open to remote frontend engineering opportunities and meaningful collaborations.**
+
+</div>
+
+<p><img src="./assets/blueprint/section-about.svg" width="100%" alt="About" /></p>
+
+<img src="./assets/blueprint/about.svg" width="100%" alt="About and engineering focus: product experience, frontend engineering, quality and collaboration. See the plain-text profile below for the full descriptions." />
+
+<p><img src="./assets/blueprint/section-work.svg" width="100%" alt="Selected work" /></p>
+
+<div align="center">
+  <a href="https://opari.app"><img src="./assets/blueprint/opari.svg" width="49%" alt="Opari — social fundraising and campaign platform. Production frontend: authentication, campaigns, user profiles, payments and social interactions." /></a>
+  <a href="https://whiterosekid.com"><img src="./assets/blueprint/white-rose-kid.svg" width="49%" alt="White Rose Kid — e-commerce platform and admin dashboard. Customer-facing frontend and administration interface with Clofy." /></a>
+</div>
+
+> Much of my production and collaborative work lives in private repositories or on GitLab.
+
+<p><img src="./assets/blueprint/section-toolkit.svg" width="100%" alt="Technical toolkit" /></p>
+
+<img src="./assets/blueprint/toolkit.svg" width="100%" alt="Technical toolkit: frontend, application state and data, development environments, tooling and design, and currently exploring. Full technology names are in the plain-text profile below." />
+
+<p><img src="./assets/blueprint/section-learning.svg" width="100%" alt="Current learning direction" /></p>
+
+<img src="./assets/blueprint/learning.svg" width="100%" alt="Current learning direction: primary frontend engineering focus, complementary skills, agentic software engineering, and collaboration." />
+
+<p align="center">
+  <a href="https://www.linkedin.com/in/pezhdev/"><img src="./assets/blueprint/footer.svg" width="100%" alt="Build for people. Engineer for change. Let's connect on LinkedIn." /></a>
+</p>
+
+<div align="center">
+
+[Let's connect on LinkedIn](https://www.linkedin.com/in/pezhdev/)
+
+</div>
+
+<details>
+<summary>Plain-text profile — about, work, toolkit and learning</summary>
+
+**Pezhwa Yazdan · Frontend Developer**
+
+Design-minded. Engineering-driven.
 
 **Building thoughtful, reliable frontend systems with React, Next.js and TypeScript.**
 
 Open to remote frontend engineering opportunities and meaningful collaborations.
-
-</div>
 
 ## About
 
@@ -49,10 +89,10 @@ I'm committed to continuous learning and going deeper into the fundamentals, arc
 
 | Area | Technologies & practices |
 | :--- | :--- |
-| **Frontend** | <img src="./assets/toolkit-frontend.svg" height="38" alt="Frontend technology icons" /><br/>React · Next.js · TypeScript · JavaScript · HTML · CSS · Tailwind CSS<br/>**Ant Design** · Responsive UI · Component architecture |
+| **Frontend** | React · Next.js · TypeScript · JavaScript · HTML · CSS · Tailwind CSS<br/>**Ant Design** · Responsive UI · Component architecture |
 | **Application state & data** | TanStack Query · Zustand · Redux Toolkit · React Hook Form<br/>Axios · REST APIs · Auth.js |
-| **Development environments** | <img src="./assets/toolkit-environment.svg" height="38" alt="Development environment icons" /><br/>**Docker** · Linux · Bash |
-| **Tooling & design** | <img src="./assets/toolkit-tooling.svg" height="38" alt="Development and design icons" /> <img src="./assets/toolkit-collaboration.svg" height="38" alt="Jira, Bitbucket and Confluence icons" /><br/>Git · GitHub · GitLab · Vite · Figma · VS Code<br/>**Jira · Bitbucket · Confluence** |
+| **Development environments** | **Docker** · Linux · Bash |
+| **Tooling & design** | Git · GitHub · GitLab · Vite · Figma · VS Code<br/>**Jira · Bitbucket · Confluence** |
 | **Currently exploring** | **Frontend engineering in depth** · Backend engineering · Linux administration · System design · Agentic software engineering |
 
 ## Current learning direction
@@ -62,12 +102,5 @@ I'm committed to continuous learning and going deeper into the fundamentals, arc
 - **Agentic software engineering:** Learning how to plan, orchestrate, review, and verify work with coding agents while keeping engineering judgment and ownership at the center.
 - **Collaboration:** Building products and improving engineering practices with the Clofy team.
 
----
 
-<div align="center">
-
-**Build for people. Engineer for change.**
-
-[Let's connect on LinkedIn](https://www.linkedin.com/in/pezhdev/)
-
-</div>
+</details>
