@@ -22,66 +22,67 @@ function parseCalendar(html) {
 }
 
 function renderCalendar(days) {
-  const num=n=>n.toLocaleString("en-US");
-  const short=d=>new Date(d+"T00:00:00Z").toLocaleDateString("en-US",{month:"short",day:"numeric",year:"numeric",timeZone:"UTC"});
-  const month=d=>new Date(d+"T00:00:00Z").toLocaleDateString("en-US",{month:"short",timeZone:"UTC"});
-  const total=days.reduce((s,d)=>s+d.count,0), active=days.filter(d=>d.count>0).length;
-  let run=0,longest=0;
-  for(const d of days){run=d.count>0?run+1:0;longest=Math.max(longest,run);}
-  const recent=days.slice(-30), recentTotal=recent.reduce((s,d)=>s+d.count,0), last=days.at(-1).date;
-  const colors=["#182b38","#185b5d","#218d89","#24b7a5","#62e5cd"];
-  const firstMs=Date.parse(days[0].date), firstDow=new Date(firstMs).getUTCDay(), origin=firstMs-firstDow*86400000;
-  const x0=102,y0=215,pitch=18,cell=14.5;
-  const weeks=days.map(d=>Math.floor((Date.parse(d.date)-origin)/604800000));
-  if(Math.max(...weeks)>53) throw new Error("Calendar wider than available layout.");
-  const rects=days.map((d,i)=>`<rect x="${x0+weeks[i]*pitch}" y="${y0+new Date(d.date+"T00:00:00Z").getUTCDay()*pitch}" width="${cell}" height="${cell}" rx="3" fill="${colors[d.level]}"><title>${d.date}: ${num(d.count)} contribution${d.count===1?"":"s"}</title></rect>`).join("\n");
-  const monthStarts=[]; let previous="";
-  for(let i=0;i<days.length;i++){const m=days[i].date.slice(0,7);if(m!==previous){monthStarts.push({week:weeks[i],date:days[i].date});previous=m;}}
-  const months=monthStarts.filter((m,i)=>i!==0||monthStarts.length===1||monthStarts[1].week-m.week>=2).map(m=>`<text x="${x0+m.week*pitch}" y="205">${month(m.date)}</text>`);
-  const stat=(x,label,value,caption)=>`<g transform="translate(${x} 82)">
-    <rect width="247" height="85" rx="9" fill="#10232f" stroke="#304958"/>
-    <text x="15" y="21" font-family="Consolas,monospace" font-size="12" font-weight="bold" letter-spacing="1" fill="#91abbb">${label}</text>
-    <text x="15" y="55" font-family="Arial,Helvetica,sans-serif" font-weight="bold" font-size="31" fill="#eaf7f7">${value}</text>
-    <text x="15" y="72" font-family="Arial,Helvetica,sans-serif" font-size="11" fill="#80a1b0">${caption}</text>
-  </g>`;
-  const recentMax=Math.max(1,...recent.map(d=>d.count)), bars=recent.map((d,i)=>{const ht=d.count===0?2:Math.max(3,30*d.count/recentMax);return `<rect x="${940+i*3.8}" y="${143-ht}" width="2.7" height="${ht}" rx="1" fill="${d.count?colors[d.level]:colors[0]}"><title>${d.date}: ${d.count}</title></rect>`}).join("");
-  return `<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="390" viewBox="0 0 1120 390" role="img" aria-labelledby="title description">
-  <title id="title">GitHub contribution activity</title>
-  <desc id="description">${num(total)} visible contributions on ${num(active)} active days, longest streak ${num(longest)} days, ${num(recentTotal)} contributions in the last 30 days. Calendar from ${short(days[0].date)} to ${short(last)}.</desc>
-  <defs>
-    <linearGradient id="bg" x1="0" x2="1" y1="0" y2="1"><stop stop-color="#0b1722"/><stop offset="1" stop-color="#122331"/></linearGradient>
-    <linearGradient id="accent"><stop stop-color="#42dcc7"/><stop offset="1" stop-color="#3987cb"/></linearGradient>
-  </defs>
-  <rect x="1" y="1" width="1118" height="388" rx="16" stroke="#365268" fill="url(#bg)"/>
-  <rect x="2" y="2" width="1116" height="4" rx="2" fill="url(#accent)"/>
-  <g font-family="Arial,Helvetica,sans-serif">
-    <text x="40" y="43" fill="#f3f8fa" font-size="26" font-weight="bold">Contribution activity</text>
-    <text x="40" y="64" fill="#95aebf" font-size="14">Publicly visible GitHub profile calendar</text>
-    <text x="1080" y="38" text-anchor="end" fill="#51e1ca" font-size="12" font-family="Consolas, monospace" font-weight="bold">GITHUB DATA</text>
-    <text x="1080" y="60" text-anchor="end" fill="#94acba" font-size="12">Through ${short(last)}</text>
-  </g>
-  ${stat(40,"CONTRIBUTIONS",num(total),"Visible in this calendar")}
-  ${stat(304,"ACTIVE DAYS",num(active),"Days with contributions")}
-  ${stat(568,"LONGEST STREAK",num(longest)+"d","Consecutive active days")}
-  ${stat(832,"LAST 30 DAYS",num(recentTotal),"Recent contributions")}
-  ${bars}
-  <text x="40" y="190" font-family="Arial,Helvetica,sans-serif" font-weight="bold" font-size="14" fill="#c5dae0">Contribution calendar</text>
-  <g font-family="Consolas,monospace" font-size="12" fill="#95acba">${months.join("")}
-    <text x="51" y="${y0+pitch+11}">Mon</text>
-    <text x="51" y="${y0+3*pitch+11}">Wed</text>
-    <text x="51" y="${y0+5*pitch+11}">Fri</text>
-  </g>
-  ${rects}
-  <line x1="40" y1="349" x2="1080" y2="349" stroke="#304958"/>
-  <text x="40" y="373" fill="#91aebc" font-family="Arial,Helvetica,sans-serif" font-size="13">${short(days[0].date)} — ${short(last)}</text>
-  <g transform="translate(837 358)" font-family="Arial,Helvetica,sans-serif" font-size="12" fill="#95acba">
-    <text x="0" y="12">Less</text>
-    ${colors.map((c,i)=>`<rect x="${36+i*20}" width="15" height="15" rx="3" fill="${c}"/>`).join("")}
-    <text x="142" y="12">More</text>
-  </g>
-</svg>`;
+ const colors=['#142e4e','#22568a','#218ac4','#53dafa','#ffc449']
+ const offset=new Date(days[0].date).getUTCDay()
+ const cells=days.map((d,i)=>({...d,x:85+19*Math.floor((offset+i)/7),y:62+17*((offset+i)%7)}))
+ // A fixed-speed sweep in each direction keeps a full year as fast as a quiet one.
+ const columns=new Map()
+ for(const cell of cells){
+   if(!cell.count) continue
+   if(!columns.has(cell.x)) columns.set(cell.x,[])
+   columns.get(cell.x).push(cell)
+ }
+ const total=days.reduce((a,d)=>a+d.count,0)
+ const left=85, right=Math.max(1075,cells.at(-1).x)
+ const sweep=3.1, turn=.2, duration=+(2*sweep+turn+1.2).toFixed(2)
+ const positions=[left,right,right,left,left]
+ const times=[0,sweep/duration,(sweep+turn)/duration,(2*sweep+turn)/duration,1]
+ let effects=''
+ for(const [x,active] of columns){
+   const column=(x-left)/19
+   const progress=(x-left)/(right-left)
+   // Vary the row by week. Near the turnaround, leave room between impacts.
+   const first=(column*3+Math.floor(column/5))%active.length
+   const shots=[[active[first],sweep*progress]]
+   if(active.length>1){
+     const second=(first+Math.ceil(active.length/2))%active.length
+     shots.push([active[second],turn+sweep*(2-progress)])
+   }
+   for(const [target,t] of shots){
+     const {y}=target
+     const anim=(attr,values,keys)=>`<animate attributeName="${attr}" values="${values}" keyTimes="${keys.map((k,i)=>i===0?0:i===keys.length-1?1:+((t+k)/duration).toFixed(6)).join(';')}" dur="${duration}s" repeatCount="indefinite"/>`
+     // Times are relative to arrival. Impact at 150 ms, then ease the cell back in.
+     target.hit=anim('opacity','1;1;0;0;1;1',[0,.15,.21,.53,1.18,duration-t])
+       .replace('<animate ', '<animate calcMode="spline" keySplines="0 0 1 1;0.4 0 1 1;0 0 1 1;0.42 0 0.58 1;0 0 1 1" ')
+     effects+=`<g transform="translate(${x} 0)">
+     <rect x="-1.5" y="188" width="3" height="10" rx="1.5" fill="#c6faff" opacity="0">
+     ${anim('opacity','0;0;1;1;0;0',[-t,.012,.022,.15,.16,duration-t])}
+     ${anim('y',`188;188;${y-4};${y-4}`,[-t,.012,.15,duration-t])}</rect>
+     <circle cy="${y}" r="0" stroke="#fff1aa" stroke-width="2" fill="none" opacity="0">
+     ${anim('r','0;0;11;11',[-t,.15,.37,duration-t])}
+     ${anim('opacity','0;0;1;0;0',[-t,.14,.16,.37,duration-t])}</circle></g>`
+   }
+ }
+ return `<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="268" viewBox="0 0 1120 268" font-family="Consolas,monospace" font-size="14" fill="#a5c9e8">
+ <title>${total} visible contributions through ${days.at(-1).date}</title>
+ <defs><pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M32 0H0V32" stroke="#193956" fill="none"/></pattern></defs>
+ <rect x="1" y="1" width="1118" height="266" rx="10" stroke="#326c98" fill="#081b32"/>
+ <rect x="5" y="5" width="1110" height="258" fill="url(#grid)"/>
+ <rect x="22" y="13" width="148" height="26" rx="4" fill="#55d9f6"/>
+ <text x="96" y="31" text-anchor="middle" fill="#081b32" font-weight="bold">SPACE SHOOTER</text>
+ <text x="1092" y="31" text-anchor="end">@pejhvaman · ${days[0].date} — ${days.at(-1).date}</text>
+ <text x="25" y="84">MON</text><text x="25" y="118">WED</text><text x="25" y="152">FRI</text>
+ ${cells.map(d=>`<rect x="${d.x-8}" y="${d.y-7}" width="16" height="14" rx="2" fill="${colors[d.level]}"><title>${d.date}: ${d.count}</title>${d.hit||''}</rect>`).join('\n')}
+ <path d="M25 206H1095" stroke="#34658b" stroke-dasharray="4 6"/>
+ ${effects}
+ <g transform="translate(85 0)">
+ <animateTransform attributeName="transform" type="translate" values="${positions.map(x=>x+' 0').join(';')}" keyTimes="${times.join(';')}" dur="${duration}s" repeatCount="indefinite"/>
+ <path d="M0 188L20 219L6 215L0 219L-6 215L-20 219Z" stroke="#59dcff" stroke-width="2" fill="#0b3451"/>
+ <circle cy="206" r="4" fill="#61e2ff"/>
+ <path d="M-4 221L0 230L4 221" fill="#ffca59"><animate attributeName="opacity" values=".4;1;.4" dur=".45s" repeatCount="indefinite"/></path></g>
+ <text x="25" y="251" fill="#75deff">${total} CONTRIBUTIONS · ${cells.filter(d=>d.count).length} ACTIVE DAYS</text>
+ <text x="905" y="251">LESS</text>${colors.map((c,i)=>`<rect x="${952+i*18}" y="239" width="14" height="14" rx="2" fill="${c}"/>`).join('')}<text x="1050" y="251">MORE</text></svg>`
 }
-
 const response = await fetch("https://github.com/users/pejhvaman/contributions", {
   headers: {
     "Accept": "text/html",

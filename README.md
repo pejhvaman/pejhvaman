@@ -1,73 +1,40 @@
 <div align="center">
 
-<img src="./assets/profile-hero.svg" width="100%" alt="Pezhwa Yazdan — Frontend Developer. Design-minded, engineering-driven." />
+<img src="./assets/blueprint/hero.svg" width="100%" alt="Pezhwa Yazdan — Frontend Developer. Design-minded. Engineering-driven. Building thoughtful, reliable frontend systems with React, Next.js and TypeScript." />
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/pezhdev/)
-[![GitLab](https://img.shields.io/badge/GitLab-Profile-172B3B?style=for-the-badge&logo=gitlab&logoColor=FC6D26)](https://gitlab.com/pejhvaman)
-[![GitHub](https://img.shields.io/badge/GitHub-Repositories-172B3B?style=for-the-badge&logo=github&logoColor=white)](https://github.com/pejhvaman?tab=repositories)
+<a href="https://www.linkedin.com/in/pezhdev/"><img src="./assets/blueprint/linkedin.svg" height="42" alt="LinkedIn" /></a>
+<a href="https://gitlab.com/pejhvaman"><img src="./assets/blueprint/gitlab.svg" height="42" alt="GitLab" /></a>
+<a href="https://github.com/pejhvaman?tab=repositories"><img src="./assets/blueprint/github.svg" height="42" alt="GitHub repositories" /></a>
 
-**Building thoughtful, reliable frontend systems with React, Next.js and TypeScript.**
-
-Open to remote frontend engineering opportunities and meaningful collaborations.
+**Open to remote frontend engineering opportunities and meaningful collaborations.**
 
 </div>
 
-## About
+<p><img src="./assets/blueprint/section-about.svg" width="100%" alt="About" /></p>
 
-I'm a frontend developer who enjoys turning complex product requirements into intuitive interfaces and maintainable software. My work spans production web applications, e-commerce, dashboards, authentication, and API-driven experiences.
+<img src="./assets/blueprint/about.svg" width="100%" alt="About and engineering focus: product experience, frontend engineering, quality and collaboration. Building production web applications, e-commerce, dashboards, authentication and API-driven experiences while deepening frontend engineering." />
 
-I'm committed to continuous learning and going deeper into the fundamentals, architecture, and craft of frontend engineering.
+<p><img src="./assets/blueprint/section-work.svg" width="100%" alt="Selected work" /></p>
 
-| Engineering focus | What I bring |
-| :--- | :--- |
-| **Product experience** | Responsive interfaces, accessibility, and attention to UI/UX |
-| **Frontend engineering** | Type-safe architecture, server state, robust authentication, and reusable components |
-| **Quality & collaboration** | Maintainable code, performance, clear documentation, and working closely with teams |
-
-## Selected work
-
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <h3><a href="https://opari.app">Opari</a></h3>
-      <p><strong>Social fundraising &amp; campaign platform</strong></p>
-      <p>Contributed to production frontend features spanning authentication, campaigns, user profiles, payments, and social interactions.</p>
-      <p><code>Next.js</code> · <code>React</code> · <code>TypeScript</code></p>
-    </td>
-    <td width="50%" valign="top">
-      <h3><a href="https://whiterosekid.com">White Rose Kid</a></h3>
-      <p><strong>E-commerce platform &amp; admin dashboard</strong></p>
-      <p>Developed the customer-facing frontend and administration interface with the Clofy engineering team.</p>
-      <p><code>Frontend</code> · <code>E-commerce</code> · <code>Dashboard</code></p>
-    </td>
-  </tr>
-</table>
+<div align="center">
+  <a href="https://opari.app"><img src="./assets/blueprint/opari.svg" width="49%" alt="Opari — social fundraising and campaign platform. Production frontend: authentication, campaigns, user profiles, payments and social interactions." /></a>
+  <a href="https://whiterosekid.com"><img src="./assets/blueprint/white-rose-kid.svg" width="49%" alt="White Rose Kid — e-commerce platform and admin dashboard. Customer-facing frontend and administration interface with Clofy." /></a>
+</div>
 
 > Much of my production and collaborative work lives in private repositories or on GitLab.
 
-## Technical toolkit
+<p><img src="./assets/blueprint/section-toolkit.svg" width="100%" alt="Technical toolkit" /></p>
 
-| Area | Technologies & practices |
-| :--- | :--- |
-| **Frontend** | <img src="./assets/toolkit-frontend.svg" height="38" alt="Frontend technology icons" /><br/>React · Next.js · TypeScript · JavaScript · HTML · CSS · Tailwind CSS<br/>**Ant Design** · Responsive UI · Component architecture |
-| **Application state & data** | TanStack Query · Zustand · Redux Toolkit · React Hook Form<br/>Axios · REST APIs · Auth.js |
-| **Development environments** | <img src="./assets/toolkit-environment.svg" height="38" alt="Development environment icons" /><br/>**Docker** · Linux · Bash |
-| **Tooling & design** | <img src="./assets/toolkit-tooling.svg" height="38" alt="Development and design icons" /> <img src="./assets/toolkit-collaboration.svg" height="38" alt="Jira, Bitbucket and Confluence icons" /><br/>Git · GitHub · GitLab · Vite · Figma · VS Code<br/>**Jira · Bitbucket · Confluence** |
-| **Currently exploring** | **Frontend engineering in depth** · Backend engineering · Linux administration · System design · Agentic software engineering |
+<img src="./assets/blueprint/toolkit.svg" width="100%" alt="Technical toolkit: React, Next.js, TypeScript, JavaScript, HTML, CSS, Tailwind CSS, Ant Design, TanStack Query, Zustand, Redux Toolkit, React Hook Form, Axios, REST APIs, Auth.js, Docker, Linux, Bash, Git, GitHub, GitLab, Vite, Figma, VS Code, Jira, Bitbucket and Confluence. Learning frontend engineering in depth, backend engineering, Linux administration, system design and agentic software engineering." />
 
-## Current learning direction
+<p><img src="./assets/blueprint/section-learning.svg" width="100%" alt="Current learning direction" /></p>
 
-- **Primary focus:** Deepening frontend engineering, including browser fundamentals, frontend architecture, performance, accessibility, and testing.
-- **Complementary skills:** Developing a stronger understanding of backend and API design, Linux, containers, and system design.
-- **Agentic software engineering:** Learning how to plan, orchestrate, review, and verify work with coding agents while keeping engineering judgment and ownership at the center.
-- **Collaboration:** Building products and improving engineering practices with the Clofy team.
+<img src="./assets/blueprint/learning.svg" width="100%" alt="Current learning direction: primary frontend engineering focus, complementary skills, agentic software engineering, and collaboration." />
 
----
+<p><img src="./assets/blueprint/section-activity.svg" width="100%" alt="Contribution activity" /></p>
 
-<div align="center">
+<a href="https://github.com/pejhvaman?tab=overview"><img src="./assets/github-activity.svg" width="100%" alt="Public GitHub contribution calendar with an animated ship targeting active days" /></a>
 
-**Build for people. Engineer for change.**
-
-[Let's connect on LinkedIn](https://www.linkedin.com/in/pezhdev/)
-
-</div>
+<p align="center">
+  <img src="./assets/blueprint/footer.svg" width="100%" alt="Build for people. Engineer for change." />
+</p>

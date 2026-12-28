@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="47" viewBox="0 0 1120 47" role="img" aria-labelledby="name description">
+<title id="name">Current learning direction</title><desc id="description">Section heading: Current learning direction</desc>
+<defs>
+  <linearGradient id="bg" x1="0" x2="1" y1="0" y2="1"><stop stop-color="#08172c"/><stop offset="1" stop-color="#0b2541"/></linearGradient>
+  <radialGradient id="flare"><stop stop-color="#2a78b8" stop-opacity=".21"/><stop offset="1" stop-color="#2a78b8" stop-opacity="0"/></radialGradient>
+  <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse"><path d="M24 0H0V24" fill="none" stroke="#3d7eb2" stroke-opacity=".15" stroke-width="1"/><path d="M12 0V24M0 12H24" fill="none" stroke="#32638a" stroke-opacity=".065" stroke-width="1"/></pattern>
+  <clipPath id="bounds"><rect x="1" y="1" width="1118" height="45" rx="8"/></clipPath>
+</defs>
+<g clip-path="url(#bounds)">
+<rect width="1120" height="47" fill="url(#bg)"/>
+<rect width="1120" height="47" fill="url(#grid)"/>
+<ellipse cx="918.4" cy="23.5" rx="515.2" ry="42.300000000000004" fill="url(#flare)"/>
+<rect x="9" y="8" width="6" height="31" rx="2" fill="#54d6f5"/>
+<text x="29" y="30" fill="#f2f8ff" font-family="Consolas, SFMono-Regular, monospace" font-size="17" font-weight="700" text-anchor="start" letter-spacing="1.9">CURRENT LEARNING DIRECTION</text>
+<path d="M368 24H1077" stroke="#3877a0" stroke-opacity=".58" stroke-width="1" stroke-dasharray="3 5"/>
+<path d="M1080 14H1098V32H1080Z M1083 17L1095 29 M1095 17L1083 29" fill="none" stroke="#4dbbdf" stroke-opacity=".70" stroke-width="1"/>
+</g>
+<rect x="1" y="1" width="1118" height="45" rx="8" fill="none" stroke="#326c98" stroke-width="1.25"/>
+<path d="M14 5H5V14 M1106 5H1115V14 M5 33V42H14 M1115 33V42H1106" fill="none" stroke="#56c9ed" stroke-opacity=".75" stroke-width="1.3"/>
+</svg>

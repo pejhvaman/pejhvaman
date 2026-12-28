@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="394" viewBox="0 0 1120 394" role="img" aria-labelledby="name description">
+<title id="name">Current learning direction</title><desc id="description">Primary focus: Deepening frontend engineering, including browser fundamentals, frontend architecture, performance, accessibility, and testing. Complementary skills: backend and API design, Linux, containers, and system design. Agentic software engineering: learning how to plan, orchestrate, review, and verify work with coding agents while keeping engineering judgment and ownership at the center. Collaboration: building products and improving engineering practices with the Clofy team.</desc>
+<defs>
+  <linearGradient id="bg" x1="0" x2="1" y1="0" y2="1"><stop stop-color="#08172c"/><stop offset="1" stop-color="#0b2541"/></linearGradient>
+  <radialGradient id="flare"><stop stop-color="#2a78b8" stop-opacity=".21"/><stop offset="1" stop-color="#2a78b8" stop-opacity="0"/></radialGradient>
+  <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse"><path d="M24 0H0V24" fill="none" stroke="#3d7eb2" stroke-opacity=".15" stroke-width="1"/><path d="M12 0V24M0 12H24" fill="none" stroke="#32638a" stroke-opacity=".065" stroke-width="1"/></pattern>
+  <clipPath id="bounds"><rect x="1" y="1" width="1118" height="392" rx="10"/></clipPath>
+</defs>
+<g clip-path="url(#bounds)">
+<rect width="1120" height="394" fill="url(#bg)"/>
+<rect width="1120" height="394" fill="url(#grid)"/>
+<ellipse cx="918.4" cy="197" rx="515.2" ry="354.6" fill="url(#flare)"/>
+<rect x="18" y="18" width="534" height="166" rx="7" fill="#0b213a" fill-opacity=".92" stroke="#3b7daf" stroke-opacity=".9"/><path d="M22 37V22H37" fill="none" stroke="#62ccf0" stroke-opacity=".8" stroke-width="1.3"/>
+<text x="38" y="52" fill="#ecf6ff" font-family="Arial, Helvetica, sans-serif" font-size="23" font-weight="700" text-anchor="start" letter-spacing="0">Primary focus</text>
+<path d="M38 66H532" stroke="#3677a3" stroke-opacity=".67" stroke-dasharray="3 4"/>
+<text x="38" y="94" fill="#cbdfee" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="400" text-anchor="start" letter-spacing="0">Deepening frontend engineering, including</text>
+<text x="38" y="118" fill="#cbdfee" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="400" text-anchor="start" letter-spacing="0">browser fundamentals, frontend architecture,</text>
+<text x="38" y="142" fill="#cbdfee" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="400" text-anchor="start" letter-spacing="0">performance, accessibility, and testing.</text>
+<path d="M523 32h15v15h-15z M527 36h7v7h-7z" fill="none" stroke="#63d2ef" stroke-opacity=".7" stroke-width="1"/><rect x="568" y="18" width="534" height="166" rx="7" fill="#0b213a" fill-opacity=".92" stroke="#3b7daf" stroke-opacity=".9"/><path d="M572 37V22H587" fill="none" stroke="#62ccf0" stroke-opacity=".8" stroke-width="1.3"/>
+<text x="588" y="52" fill="#ecf6ff" font-family="Arial, Helvetica, sans-serif" font-size="23" font-weight="700" text-anchor="start" letter-spacing="0">Complementary skills</text>
+<path d="M588 66H1082" stroke="#3677a3" stroke-opacity=".67" stroke-dasharray="3 4"/>
+<text x="588" y="94" fill="#cbdfee" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="400" text-anchor="start" letter-spacing="0">Developing a stronger understanding of</text>
+<text x="588" y="118" fill="#cbdfee" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="400" text-anchor="start" letter-spacing="0">backend and API design, Linux, containers,</text>
+<text x="588" y="142" fill="#cbdfee" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="400" text-anchor="start" letter-spacing="0">and system design.</text>
+<path d="M1073 32h15v15h-15z M1077 36h7v7h-7z" fill="none" stroke="#63d2ef" stroke-opacity=".7" stroke-width="1"/><rect x="18" y="200" width="534" height="176" rx="7" fill="#0b213a" fill-opacity=".92" stroke="#3b7daf" stroke-opacity=".9"/><path d="M22 219V204H37" fill="none" stroke="#62ccf0" stroke-opacity=".8" stroke-width="1.3"/>
+<text x="38" y="234" fill="#ecf6ff" font-family="Arial, Helvetica, sans-serif" font-size="23" font-weight="700" text-anchor="start" letter-spacing="0">Agentic software engineering</text>
+<path d="M38 248H532" stroke="#3677a3" stroke-opacity=".67" stroke-dasharray="3 4"/>
+<text x="38" y="276" fill="#cbdfee" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="400" text-anchor="start" letter-spacing="0">Learning how to plan, orchestrate, review,</text>
+<text x="38" y="300" fill="#cbdfee" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="400" text-anchor="start" letter-spacing="0">and verify work with coding agents while</text>
+<text x="38" y="324" fill="#cbdfee" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="400" text-anchor="start" letter-spacing="0">keeping engineering judgment and ownership</text>
+<text x="38" y="348" fill="#cbdfee" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="400" text-anchor="start" letter-spacing="0">at the center.</text>
+<path d="M523 214h15v15h-15z M527 218h7v7h-7z" fill="none" stroke="#63d2ef" stroke-opacity=".7" stroke-width="1"/><rect x="568" y="200" width="534" height="176" rx="7" fill="#0b213a" fill-opacity=".92" stroke="#3b7daf" stroke-opacity=".9"/><path d="M572 219V204H587" fill="none" stroke="#62ccf0" stroke-opacity=".8" stroke-width="1.3"/>
+<text x="588" y="234" fill="#ecf6ff" font-family="Arial, Helvetica, sans-serif" font-size="23" font-weight="700" text-anchor="start" letter-spacing="0">Collaboration</text>
+<path d="M588 248H1082" stroke="#3677a3" stroke-opacity=".67" stroke-dasharray="3 4"/>
+<text x="588" y="276" fill="#cbdfee" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="400" text-anchor="start" letter-spacing="0">Building products and improving engineering</text>
+<text x="588" y="300" fill="#cbdfee" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="400" text-anchor="start" letter-spacing="0">practices with the Clofy team.</text>
+<path d="M1073 214h15v15h-15z M1077 218h7v7h-7z" fill="none" stroke="#63d2ef" stroke-opacity=".7" stroke-width="1"/>
+</g>
+<rect x="1" y="1" width="1118" height="392" rx="10" fill="none" stroke="#326c98" stroke-width="1.25"/>
+<path d="M14 5H5V14 M1106 5H1115V14 M5 380V389H14 M1115 380V389H1106" fill="none" stroke="#56c9ed" stroke-opacity=".75" stroke-width="1.3"/>
+</svg>
