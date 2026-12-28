@@ -21,7 +21,7 @@
   <a href="https://whiterosekid.com"><img src="./assets/blueprint/white-rose-kid.svg" width="49%" alt="White Rose Kid — e-commerce platform and admin dashboard. Customer-facing frontend and administration interface with Clofy." /></a>
 </div>
 
-> Much of my production and collaborative work lives in private repositories or on GitLab.
+> Much of my production and collaborative work lives in private repositories.
 
 <p><img src="./assets/blueprint/section-toolkit.svg" width="100%" alt="Technical toolkit" /></p>
 
