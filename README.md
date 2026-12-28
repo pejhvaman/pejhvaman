@@ -31,6 +31,10 @@
 
 <img src="./assets/blueprint/learning.svg" width="100%" alt="Current learning direction: primary frontend engineering focus, complementary skills, agentic software engineering, and collaboration." />
 
+<p><img src="./assets/blueprint/section-activity.svg" width="100%" alt="Contribution activity" /></p>
+
+<a href="https://github.com/pejhvaman?tab=overview"><img src="./assets/github-activity.svg" width="100%" alt="Public GitHub contribution calendar with an animated ship targeting active days" /></a>
+
 <p align="center">
   <img src="./assets/blueprint/footer.svg" width="100%" alt="Build for people. Engineer for change." />
 </p>
