@@ -27,24 +27,28 @@ function renderCalendar(days) {
  const cells=days.map((d,i)=>({...d,x:85+19*Math.floor((offset+i)/7),y:62+17*((offset+i)%7)}))
  const targets=cells.filter(d=>d.count).slice(-8).sort((a,b)=>a.x-b.x)
  const total=days.reduce((a,d)=>a+d.count,0)
- const duration=10+2*targets.length
+ const duration=5+0.32*targets.length
  const times=[0], positions=[85]
  let effects='',previous=85,t=0
  const pause=(time,x)=>{times.push(time/duration);positions.push(x)}
- for(const {x,y} of targets){
-   t+=1+4*(x-previous)/990
+ for(const target of targets){
+   const {x,y}=target
+   t+=.1+2*(x-previous)/990
    pause(t,x)
    const anim=(attr,values,keys)=>`<animate attributeName="${attr}" values="${values}" keyTimes="${keys.map((k,i)=>i===0?0:i===keys.length-1?1:(t+k)/duration).join(';')}" dur="${duration}s" repeatCount="indefinite"/>`
+   // Times are relative to arrival. Impact at 150 ms, then ease the cell back in.
+   target.hit=anim('opacity','1;1;0;0;1;1',[0,.15,.21,.53,1.18,duration-t])
+     .replace('<animate ', '<animate calcMode="spline" keySplines="0 0 1 1;0.4 0 1 1;0 0 1 1;0.42 0 0.58 1;0 0 1 1" ')
    effects+=`<g transform="translate(${x} 0)">
    <rect x="-1.5" y="188" width="3" height="10" rx="1.5" fill="#c6faff" opacity="0">
-   ${anim('opacity','0;0;1;1;0;0',[-t,.06,.09,.55,.56,duration-t])}
-   ${anim('y',`188;188;${y-4};${y-4}`,[-t,.06,.55,duration-t])}</rect>
+   ${anim('opacity','0;0;1;1;0;0',[-t,.012,.022,.15,.16,duration-t])}
+   ${anim('y',`188;188;${y-4};${y-4}`,[-t,.012,.15,duration-t])}</rect>
    <circle cy="${y}" r="0" stroke="#fff1aa" stroke-width="2" fill="none" opacity="0">
-   ${anim('r','0;0;16;16',[-t,.53,.94,duration-t])}
-   ${anim('opacity','0;0;1;0;0',[-t,.52,.56,.94,duration-t])}</circle></g>`
-   t+=1;pause(t,x);previous=x
+   ${anim('r','0;0;16;16',[-t,.15,.37,duration-t])}
+   ${anim('opacity','0;0;1;0;0',[-t,.14,.16,.37,duration-t])}</circle></g>`
+   t+=.22;pause(t,x);previous=x
  }
- pause(t+1+4*(1075-previous)/990,1075)
+ pause(t+.15+2*(1075-previous)/990,1075)
  pause(duration,85)
  return `<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="268" viewBox="0 0 1120 268" font-family="Consolas,monospace" font-size="14" fill="#a5c9e8">
  <title>${total} visible contributions through ${days.at(-1).date}</title>
@@ -55,7 +59,7 @@ function renderCalendar(days) {
  <text x="96" y="31" text-anchor="middle" fill="#081b32" font-weight="bold">SPACE SHOOTER</text>
  <text x="1092" y="31" text-anchor="end">@pejhvaman · ${days[0].date} — ${days.at(-1).date}</text>
  <text x="25" y="84">MON</text><text x="25" y="118">WED</text><text x="25" y="152">FRI</text>
- ${cells.map(d=>`<rect x="${d.x-8}" y="${d.y-7}" width="16" height="14" rx="2" fill="${colors[d.level]}"><title>${d.date}: ${d.count}</title></rect>`).join('\n')}
+ ${cells.map(d=>`<rect x="${d.x-8}" y="${d.y-7}" width="16" height="14" rx="2" fill="${colors[d.level]}"><title>${d.date}: ${d.count}</title>${d.hit||''}</rect>`).join('\n')}
  <path d="M25 206H1095" stroke="#34658b" stroke-dasharray="4 6"/>
  ${effects}
  <g transform="translate(85 0)">
