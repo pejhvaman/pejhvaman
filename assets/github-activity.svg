@@ -1,11 +1,11 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1120" height="268" viewBox="0 0 1120 268" font-family="Consolas,monospace" font-size="14" fill="#a5c9e8">
- <title>27 visible contributions through 2026-12-30</title>
+ <title>27 visible contributions through 2026-12-31</title>
  <defs><pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M32 0H0V32" stroke="#193956" fill="none"/></pattern></defs>
  <rect x="1" y="1" width="1118" height="266" rx="10" stroke="#326c98" fill="#081b32"/>
  <rect x="5" y="5" width="1110" height="258" fill="url(#grid)"/>
  <rect x="22" y="13" width="148" height="26" rx="4" fill="#55d9f6"/>
  <text x="96" y="31" text-anchor="middle" fill="#081b32" font-weight="bold">SPACE SHOOTER</text>
- <text x="1092" y="31" text-anchor="end">@pejhvaman · 2025-12-28 — 2026-12-30</text>
+ <text x="1092" y="31" text-anchor="end">@pejhvaman · 2025-12-28 — 2026-12-31</text>
  <text x="25" y="84">MON</text><text x="25" y="118">WED</text><text x="25" y="152">FRI</text>
  <rect x="77" y="55" width="16" height="14" rx="2" fill="#142e4e"><title>2025-12-28: 0</title></rect>
 <rect x="77" y="72" width="16" height="14" rx="2" fill="#142e4e"><title>2025-12-29: 0</title></rect>
@@ -375,6 +375,7 @@
 <rect x="1065" y="72" width="16" height="14" rx="2" fill="#ffc449"><title>2026-12-28: 8</title><animate calcMode="spline" keySplines="0 0 1 1;0.4 0 1 1;0 0 1 1;0.42 0 0.58 1;0 0 1 1" attributeName="opacity" values="1;1;0;0;1;1" keyTimes="0;0.426808;0.434702;0.476808;0.562334;1" dur="7.6s" repeatCount="indefinite"/></rect>
 <rect x="1065" y="89" width="16" height="14" rx="2" fill="#142e4e"><title>2026-12-29: 0</title></rect>
 <rect x="1065" y="106" width="16" height="14" rx="2" fill="#142e4e"><title>2026-12-30: 0</title></rect>
+<rect x="1065" y="123" width="16" height="14" rx="2" fill="#142e4e"><title>2026-12-31: 0</title></rect>
  <path d="M25 206H1095" stroke="#34658b" stroke-dasharray="4 6"/>
  <g transform="translate(1035 0)">
      <rect x="-1.5" y="188" width="3" height="10" rx="1.5" fill="#c6faff" opacity="0">
